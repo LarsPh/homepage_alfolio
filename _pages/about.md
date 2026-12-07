@@ -19,7 +19,7 @@ I am a Ph.D. student in Computer Science at the University of Tsukuba, advised b
 
 My past research has focused on digital humans, including reconstruction from sparse images, 3D avatar editing, and animation. I am broadly interested in 3D vision, reconstruction, generation, and computer graphics.
 
-I am a doctoral research intern at [CyberAgent AI Lab](https://research.cyberagent.ai/) from August to September 2026, working on 3D scene generation.
+I have been a doctoral research intern at [CyberAgent AI Lab](https://research.cyberagent.ai/) since August 2026, working on 3D scene generation.
 
 <div class="profile-links">
 <a href="mailto:zhaorong.wang1997@gmail.com">Email</a>

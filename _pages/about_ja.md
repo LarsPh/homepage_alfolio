@@ -19,7 +19,7 @@ social: false
 
 これまで、少数画像からの人物再構成、3Dアバターの編集、アニメーションなど、デジタルヒューマンに関する研究に取り組んできました。3Dビジョン、再構成、生成、コンピュータグラフィックスに広く関心があります。
 
-2026年8月から9月まで、[サイバーエージェント AI Lab](https://research.cyberagent.ai/)で博士研究インターンに参加し、3Dシーン生成に関する研究に取り組んでいます。
+2026年8月から、[サイバーエージェント AI Lab](https://research.cyberagent.ai/)で博士研究インターンに参加し、3Dシーン生成に関する研究に取り組んでいます。
 
 <div class="profile-links">
 <a href="mailto:zhaorong.wang1997@gmail.com">Email</a>

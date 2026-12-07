@@ -1,3 +1,23 @@
+- id: wayfarer
+  kind: research
+  title: "Wayfarer: Expanding Explorable 3D Worlds via Consistency-Driven Image Generation"
+  venue: arXiv preprint, 2026
+  image: /assets/img/publication_preview/wayfarer.jpg
+  alt: Wayfarer expands an explorable 3D world from a single image.
+  url: https://larsph.github.io/wayfarer-page/
+  authors:
+    - name: Zhaorong Wang
+      me: true
+    - name: Xingchao Yang
+      url: https://yangxingchao.github.io
+  description:
+    en: A training-free method that builds and expands explorable 3D Gaussian Splatting worlds from an image or text prompt.
+    ja: 1枚の画像またはテキストから、探索可能な3D Gaussian Splatting世界を学習なしで構築・拡張する手法。
+  links:
+    - label: Project
+      url: https://larsph.github.io/wayfarer-page/
+    - label: arXiv
+      url: https://arxiv.org/abs/2612.04915
 - id: avatarmix
   kind: research
   title: "AvatarMix: Identity-Preserving Cross-Avatar Composition for Outfit Personalization"

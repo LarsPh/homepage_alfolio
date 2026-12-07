@@ -31,10 +31,25 @@
           <a href="{{ work.url }}">{{ work.title }}</a>
         </h3>
         {% if work.kind == 'research' %}
-          <p class="work-authors">
-            <strong>Zhaorong Wang</strong>, <a href="https://kanamori.cs.tsukuba.ac.jp/">Yoshihiro Kanamori</a>,
-            <a href="https://www.cgg.cs.tsukuba.ac.jp/~endo/">Yuki Endo</a>
-          </p>
+          {% if work.authors %}
+            <p class="work-authors">
+              {%- for author in work.authors -%}
+                {%- if author.me -%}
+                  <strong>{{ author.name }}</strong>
+                {%- elsif author.url -%}
+                  <a href="{{ author.url }}">{{ author.name }}</a>
+                {%- else -%}
+                  {{ author.name }}
+                {%- endif -%}
+                {%- unless forloop.last %}, {% endunless -%}
+              {%- endfor -%}
+            </p>
+          {% else %}
+            <p class="work-authors">
+              <strong>Zhaorong Wang</strong>, <a href="https://kanamori.cs.tsukuba.ac.jp/">Yoshihiro Kanamori</a>,
+              <a href="https://www.cgg.cs.tsukuba.ac.jp/~endo/">Yuki Endo</a>
+            </p>
+          {% endif %}
           <p class="work-venue">{{ work.venue }}</p>
         {% endif %}
         <p class="work-description">{{ work.description[work_lang] }}</p>
